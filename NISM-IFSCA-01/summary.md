@@ -336,7 +336,7 @@ Chapter 5 of the IFSCA (Anti Money Laundering, Counter Terrorist Financing and K
 - Specific identification and verification requirements apply to both originators and beneficiaries during wire transfers, especially for amounts over USD 1000 [pp. 81–82](source.pdf#page=81).
 
 #### 5.6.3 Responsibility of the Intermediary Institution
-- Intermediaries must retain information on wire transfer originators and beneficiaries and implement risk-based policies to manage transactions lacking required information [p. 83](source.pdf#page=83).
+- Intermediaries must retain information on wire transfer originators and beneficiaries and implement risk-based policies to manage transactions lacking required information [p. 82](source.pdf#page=82).
 
 #### 5.6.4 Domestic Wire Transfers
 - Domestic wire transfers must also adhere to identification and verification requirements set for cross-border transactions [p. 83](source.pdf#page=83).
@@ -345,13 +345,13 @@ Chapter 5 of the IFSCA (Anti Money Laundering, Counter Terrorist Financing and K
 - REs must develop and implement internal policies to prevent money laundering and terrorist financing, regularly updating them in response to risks [pp. 84–85](source.pdf#page=84).
   
 #### 5.7.1 Compliance
-- A Principal Officer must oversee compliance, promote adherence to guidelines, and ensure effective communication and training regarding AML/CFT matters [pp. 85–86](source.pdf#page=85).
+- A Principal Officer must oversee compliance, promote adherence to guidelines, and ensure effective communication and training regarding AML/CFT matters [pp. 84–85](source.pdf#page=84).
 
 #### 5.7.2 Audit
-- An independent audit function is necessary to regularly assess the effectiveness of compliance with regulations and guidelines [p. 86](source.pdf#page=86).
+- An independent audit function is necessary to regularly assess the effectiveness of compliance with regulations and guidelines [p. 85](source.pdf#page=85).
 
 #### 5.7.3 Training and Awareness
-- Periodic AML/CFT training for employees is crucial for recognizing and dealing with ML/TF activities [p. 86](source.pdf#page=86).
+- Periodic AML/CFT training for employees is crucial for recognizing and dealing with ML/TF activities [p. 85](source.pdf#page=85).
 
 ### 5.8 Record Keeping
 - REs must maintain comprehensive records related to customer due diligence, suspicious transactions, and risk assessments for at least six years [pp. 87–88](source.pdf#page=87).
