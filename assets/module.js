@@ -31,14 +31,28 @@
   function buildSectionsMenu() {
     var list = document.getElementById("sections-list");
     var menu = document.getElementById("sections");
+    var toggle = document.getElementById("contents-toggle");
+    toggle.onclick = function () { toggle.setAttribute("aria-expanded", toggle.getAttribute("aria-expanded") !== "true"); };
     article.querySelectorAll("h2").forEach(function (h) {
+      if (h.textContent.trim() === "Contents") return;
       var li = document.createElement("li");
       var a = document.createElement("a");
       a.href = "#" + h.id;
       a.textContent = h.textContent;
-      a.addEventListener("click", function () { menu.open = false; });
+      a.addEventListener("click", function () { toggle.setAttribute("aria-expanded", "false"); });
       li.appendChild(a);
       list.appendChild(li);
+    });
+    var contents = article.querySelector("h2#contents + ol");
+    if (contents) Array.from(contents.children).forEach(function (item, index) {
+      var chapter = list.children[index];
+      var label = item.firstChild;
+      if (!chapter || !label || label.nodeType !== Node.TEXT_NODE) return;
+      var parts = label.textContent.match(/^(.*?)(\s*\(pp?\.\s*)$/);
+      if (!parts) return;
+      var link = chapter.firstChild.cloneNode(false);
+      link.textContent = parts[1];
+      label.replaceWith(link, document.createTextNode(parts[2]));
     });
     if (list.children.length) menu.hidden = false;
   }

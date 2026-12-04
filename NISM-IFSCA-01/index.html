@@ -9,16 +9,19 @@
 <body>
   <header class="site-header">
     <div class="bar">
+      <img class="logo" src="../assets/nism-logo.png" alt="National Institute of Securities Markets">
       <a class="back" href="../" aria-label="All modules">&larr;<span class="back-label"> All modules</span></a>
-      <details class="sections" id="sections" hidden>
-        <summary>Sections</summary>
-        <nav aria-label="Summary sections"><ol id="sections-list"></ol></nav>
-      </details>
       <a class="pdf-button" href="source.pdf" target="_blank" rel="noopener">Open source PDF</a>
     </div>
   </header>
 
-  <main class="page">
+  <div class="reader">
+    <aside id="sections" hidden>
+      <button type="button" id="contents-toggle" aria-controls="sections-list" aria-expanded="false">Contents</button>
+      <h2>Contents</h2>
+      <nav aria-label="Summary sections"><ol id="sections-list"></ol></nav>
+    </aside>
+    <main class="page">
     <p class="hint">Page links open the PDF in a new tab at the cited page. Close or switch away from that tab to resume reading here.</p>
     <article id="summary" class="summary" data-src="summary.md" data-pdf="source.pdf">
       <p class="loading">Loading summary…</p>
@@ -28,6 +31,7 @@
       </noscript>
     </article>
   </main>
+  </div>
 
   <a class="to-top" href="#top" aria-label="Back to top">&uarr; Top</a>
 
